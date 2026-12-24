@@ -1,0 +1,357 @@
+{
+  "format": 1,
+  "id": "poche",
+  "ordre": 50,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "Creuser une poche",
+    "en": "Cutting a pocket"
+  },
+  "resume": {
+    "fr": "Dessiner sur une face de la pièce, puis enlever de la matière.",
+    "en": "Draw on a face of the part, then remove material."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Préparer un bloc",
+        "en": "Prepare a block"
+      },
+      "texte": {
+        "fr": "On part d'un bloc de 80 × 50 mm, épais de 12 mm.",
+        "en": "We start from a block of 80 × 50 mm, 12 mm thick."
+      },
+      "ou": {
+        "fr": "L'appli refait ces étapes sans s'arrêter : vous les connaissez.",
+        "en": "The app goes through these steps without stopping: you know them already."
+      },
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        },
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              40,
+              25
+            ]
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "80 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l4"
+            ],
+            "value": "50 mm"
+          }
+        },
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "12 mm"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Une esquisse sur la face",
+        "en": "A sketch on the face"
+      },
+      "texte": {
+        "fr": "Une esquisse ne se pose pas que sur les plans de départ : n'importe quelle face plane convient. Ici, le dessus du bloc. Son contour apparaît tout seul dans l'esquisse.",
+        "en": "A sketch is not limited to the starting planes: any flat face will do. Here, the top of the block. Its outline appears in the sketch by itself."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Nouvelle esquisse », puis cliquez sur la face du dessus.",
+        "en": "Model tab, “New Sketch”, then click the top face."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.create"
+        },
+        {
+          "point": [
+            25,
+            12,
+            12
+          ]
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": {
+              "face": [
+                36,
+                22.5,
+                12
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Dessiner la poche",
+        "en": "Draw the pocket"
+      },
+      "texte": {
+        "fr": "Un rectangle par centre, posé sur l'origine : la poche sera centrée.",
+        "en": "A centre rectangle on the origin: the pocket will be centred."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, petite flèche à côté de « Rectangle », « Rectangle par centre ». Cliquez sur l'origine, puis sur un coin.",
+        "en": "Sketch tab, small arrow next to “Rectangle”, “Center Rectangle”. Click the origin, then a corner."
+      },
+      "gestes": [
+        {
+          "cliquer": "family:Rectangle"
+        },
+        {
+          "cliquer": "dropdown:sketch.rectangle.center"
+        },
+        {
+          "esquisse": [
+            0,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            -25,
+            -15
+          ]
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              25,
+              15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Coter la poche",
+        "en": "Dimension the pocket"
+      },
+      "texte": {
+        "fr": "La poche mesure 50 × 30 mm.",
+        "en": "The pocket measures 50 × 30 mm."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Cote ». Cotez le côté du bas à 50, puis le côté gauche à 30.",
+        "en": "Sketch tab, “Dimension”. Set the bottom side to 50, then the left side to 30."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.dimension"
+        },
+        {
+          "esquisse": [
+            -10,
+            -15
+          ]
+        },
+        {
+          "esquisse": [
+            -10,
+            -20
+          ]
+        },
+        {
+          "taper": "50"
+        },
+        {
+          "touche": "Enter"
+        },
+        {
+          "esquisse": [
+            -25,
+            6
+          ]
+        },
+        {
+          "esquisse": [
+            -31,
+            6
+          ]
+        },
+        {
+          "taper": "30"
+        },
+        {
+          "touche": "Enter"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l5"
+            ],
+            "value": "50 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l8"
+            ],
+            "value": "30 mm"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Terminer l'esquisse",
+        "en": "Finish the sketch"
+      },
+      "texte": {
+        "fr": "On revient en 3D, avec le rectangle posé sur la face.",
+        "en": "Back to 3D, with the rectangle lying on the face."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Terminer l’esquisse ».",
+        "en": "Sketch tab, “Finish Sketch”."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.finish"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Creuser",
+        "en": "Cut"
+      },
+      "texte": {
+        "fr": "C'est encore l'extrusion, mais vers l'intérieur : avec une distance négative, elle enlève la matière au lieu d'en ajouter.",
+        "en": "This is Extrude again, but inwards: with a negative distance, it removes material instead of adding some."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Extrusion ». Cliquez à l'intérieur du rectangle, tapez -5, vérifiez l'opération « Couper », puis « Terminé ».",
+        "en": "Model tab, “Extrude”. Click inside the rectangle, type -5, check the “Cut” operation, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.extrude"
+        },
+        {
+          "point": [
+            5,
+            3,
+            12
+          ]
+        },
+        {
+          "taper": "-5"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch2",
+            "profiles": [
+              1
+            ],
+            "distance": "-5 mm",
+            "operation": "cut"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites un bloc de 100 × 60 mm, épais de 15 mm. Creusez au centre du dessus une poche de 70 × 40 mm, profonde de 8 mm.",
+      "en": "Make a block of 100 × 60 mm, 15 mm thick. In the centre of the top, cut a pocket of 70 × 40 mm, 8 mm deep."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          100,
+          60,
+          15
+        ]
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 67600
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Ajouter ou enlever de la matière, c'est le même outil : seul le sens change.",
+      "en": "Everything is right. Adding or removing material uses the same tool: only the direction changes."
+    }
+  }
+}

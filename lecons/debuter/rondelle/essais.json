@@ -1,0 +1,189 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 50
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 25
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "50 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c2"
+     ],
+     "value": "25 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "3 mm"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "trou-trop-petit",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 50
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 20
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "50 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c2"
+     ],
+     "value": "20 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "3 mm"
+    }
+   }
+  ],
+  "fautes": [
+   "diametre"
+  ]
+ },
+ {
+  "nom": "trop-epaisse",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 50
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 25
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "50 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c2"
+     ],
+     "value": "25 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "4 mm"
+    }
+   }
+  ],
+  "fautes": [
+   "dimensions"
+  ]
+ }
+]

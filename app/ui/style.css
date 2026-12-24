@@ -1,0 +1,60 @@
+:root {
+  --fond: #0d1016; --surface: #1a1f2a; --bord: rgba(255, 255, 255, .14);
+  --texte: #e7ebf3; --doux: #a3adbf; --accent: #6d8cff; --ok: #3ccf91; --alerte: #ff8080;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; height: 100vh; display: flex; flex-direction: column; background: var(--fond); color: var(--texte); font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+header { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--bord); }
+header img { width: 30px; height: 30px; }
+h1 { flex: 1; margin: 0; font-size: 17px; }
+h2 { margin: 4px 0 10px; font-size: 20px; line-height: 1.3; }
+#reglages { display: flex; align-items: center; gap: 6px; padding: 8px 16px; border-bottom: 1px solid var(--bord); color: var(--doux); font-size: 13.5px; }
+#reglages button { padding: 4px 8px; font-size: 13px; }
+#reglages button[aria-pressed="true"] { border-color: var(--accent); background: rgba(109, 140, 255, .22); }
+#reglages button:nth-last-child(2) { margin-left: auto; }
+main { flex: 1; overflow: auto; padding: 16px; }
+footer { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--bord); }
+footer:empty { display: none; }
+button, select { font: inherit; color: var(--texte); background: var(--surface); border: 1px solid var(--bord); border-radius: 9px; padding: 8px 13px; cursor: pointer; }
+button:hover:enabled, button:focus-visible { border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: default; }
+button.principal { background: var(--accent); border-color: var(--accent); color: #0b1020; font-weight: 600; margin-left: auto; }
+.lecon { display: block; width: 100%; text-align: left; margin-bottom: 10px; padding: 13px 15px; }
+.lecon b { display: block; font-size: 16px; }
+.dossier { margin-bottom: 10px; }
+.dossier summary { cursor: pointer; padding: 10px 4px; font-size: 16px; }
+.dossier summary span { float: right; }
+.lecon .faite, .dossier .faite { color: var(--ok); font-weight: 600; }
+.doux { color: var(--doux); font-size: 13.5px; }
+.progres { height: 5px; border-radius: 3px; background: var(--surface); overflow: hidden; margin-bottom: 14px; }
+.progres div { height: 100%; background: var(--accent); }
+.ou { border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 9px 9px 0; padding: 10px 14px; margin: 16px 0; }
+.ou b { display: block; font-size: 13px; color: var(--doux); font-weight: 600; }
+.champ { display: block; margin: 12px 0; font-size: 13.5px; color: var(--doux); }
+.champ input, .champ textarea, .champ select { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 15px; color: var(--texte); background: var(--surface); border: 1px solid var(--bord); border-radius: 9px; padding: 8px 11px; resize: vertical; }
+.champ :focus { outline: none; border-color: var(--accent); }
+h3 { margin: 20px 0 6px; font-size: 15px; }
+.fautes li { margin: 8px 0; }
+.reussi { color: var(--ok); }
+#message { margin: 0; padding: 9px 16px; background: var(--surface); border-top: 1px solid var(--bord); }
+#message.erreur { color: var(--alerte); }
+/* À qui le tour : violet, l'appli travaille ; vert, elle attend l'utilisateur. */
+body { --tour: var(--ok); border: 4px solid var(--tour); }
+body.travail { --tour: #b07cff; }
+#etat { display: flex; align-items: center; gap: 12px; margin: 0; padding: 12px 16px; background: color-mix(in srgb, var(--tour) 20%, var(--fond)); border-top: 1px solid var(--tour); font-size: 16px; font-weight: 600; }
+#etat::before { content: ""; flex: none; width: 13px; height: 13px; border-radius: 50%; background: var(--tour); }
+.travail #etat::before { animation: pouls 1s infinite; }
+body:not(.travail) button.principal:enabled { background: var(--ok); border-color: var(--ok); animation: appel 1.4s infinite; }
+@keyframes pouls { 50% { opacity: .25; } }
+@keyframes appel { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ok) 35%, transparent); } }
+/* Petit écran : la place va au texte de la leçon. */
+@media (max-height: 560px) {
+  header { padding: 6px 12px; }
+  #reglages { padding: 4px 12px; }
+  main { padding: 10px 14px; }
+  footer { padding: 8px 12px; }
+  #etat { padding: 7px 12px; font-size: 15px; }
+  #message { padding: 6px 12px; }
+}

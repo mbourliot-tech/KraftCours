@@ -1,0 +1,331 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      50,
+      30
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "100 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "15 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": {
+      "face": [
+       45,
+       27,
+       15
+      ]
+     }
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      35,
+      20
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "70 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l8"
+     ],
+     "value": "40 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch2",
+     "profiles": [
+      1
+     ],
+     "distance": "-8 mm",
+     "operation": "cut"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "sans-poche",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      50,
+      30
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "100 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "15 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": {
+      "face": [
+       45,
+       27,
+       15
+      ]
+     }
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      35,
+      20
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "70 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l8"
+     ],
+     "value": "40 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   }
+  ],
+  "fautes": [
+   "forme"
+  ]
+ },
+ {
+  "nom": "pas-assez-profonde",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      50,
+      30
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "100 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "15 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": {
+      "face": [
+       45,
+       27,
+       15
+      ]
+     }
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      35,
+      20
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "70 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l8"
+     ],
+     "value": "40 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch2",
+     "profiles": [
+      1
+     ],
+     "distance": "-5 mm",
+     "operation": "cut"
+    }
+   }
+  ],
+  "fautes": [
+   "forme"
+  ]
+ }
+]

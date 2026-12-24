@@ -1,0 +1,351 @@
+{
+  "format": 1,
+  "id": "plaque-percee",
+  "ordre": 10,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "La plaque percée",
+    "en": "A plate with a hole"
+  },
+  "resume": {
+    "fr": "Dessiner une esquisse, la coter, lui donner une épaisseur, puis la percer.",
+    "en": "Draw a sketch, dimension it, give it a thickness, then drill it."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Créer une esquisse",
+        "en": "Create a sketch"
+      },
+      "texte": {
+        "fr": "Presque toute pièce commence par une esquisse : un dessin à plat. On choisit le plan sur lequel dessiner, ici le plan XY, vu de dessus.",
+        "en": "Almost every part starts with a sketch: a flat drawing. You choose the plane to draw on, here the XY plane, seen from above."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Nouvelle esquisse », puis cliquez sur le plan XY.",
+        "en": "Model tab, “New Sketch”, then click the XY plane."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.create"
+        },
+        {
+          "plan": "XY"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Dessiner un rectangle",
+        "en": "Draw a rectangle"
+      },
+      "texte": {
+        "fr": "Le rectangle est dessiné depuis son centre, posé sur l'origine. La pièce sera ainsi centrée, ce qui aidera à placer le trou. Le panneau de l'esquisse annonce 2 degrés de liberté : la longueur et la largeur peuvent encore changer.",
+        "en": "The rectangle is drawn from its centre, placed on the origin. The part will be centred, which will help to place the hole. The sketch panel says 2 degrees of freedom: the length and the width can still change."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, petite flèche à côté de « Rectangle », puis « Rectangle par centre ». Cliquez sur l'origine, puis sur un coin.",
+        "en": "Sketch tab, small arrow next to “Rectangle”, then “Center Rectangle”. Click the origin, then a corner."
+      },
+      "gestes": [
+        {
+          "cliquer": "family:Rectangle"
+        },
+        {
+          "cliquer": "dropdown:sketch.rectangle.center"
+        },
+        {
+          "esquisse": [
+            0,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            -40,
+            -25
+          ]
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              40,
+              25
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Coter la longueur",
+        "en": "Dimension the length"
+      },
+      "texte": {
+        "fr": "Une cote fixe la longueur à 80 mm. Il ne reste qu'un degré de liberté.",
+        "en": "A dimension sets the length to 80 mm. One degree of freedom is left."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Cote ». Cliquez sur le côté du bas, puis à l'endroit où poser la cote, et tapez 80.",
+        "en": "Sketch tab, “Dimension”. Click the bottom side, then where to put the dimension, and type 80."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.dimension"
+        },
+        {
+          "esquisse": [
+            -10,
+            -25
+          ]
+        },
+        {
+          "esquisse": [
+            -10,
+            -31
+          ]
+        },
+        {
+          "taper": "80"
+        },
+        {
+          "touche": "Enter"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "80 mm"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Coter la largeur",
+        "en": "Dimension the width"
+      },
+      "texte": {
+        "fr": "Avec la largeur à 50 mm, il n'y a plus aucun degré de liberté : l'esquisse est entièrement contrainte. Rien ne pourra bouger par accident.",
+        "en": "With the width at 50 mm there are no degrees of freedom left: the sketch is fully constrained. Nothing can move by accident."
+      },
+      "ou": {
+        "fr": "Toujours avec « Cote », cliquez sur le côté gauche, posez la cote et tapez 50.",
+        "en": "Still with “Dimension”, click the left side, place the dimension and type 50."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.dimension"
+        },
+        {
+          "esquisse": [
+            -40,
+            8
+          ]
+        },
+        {
+          "esquisse": [
+            -46,
+            8
+          ]
+        },
+        {
+          "taper": "50"
+        },
+        {
+          "touche": "Enter"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l4"
+            ],
+            "value": "50 mm"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Terminer l'esquisse",
+        "en": "Finish the sketch"
+      },
+      "texte": {
+        "fr": "On quitte le dessin à plat pour revenir à la vue en 3D. L'esquisse reste modifiable : un double-clic dessus dans l'historique la rouvre.",
+        "en": "You leave the flat drawing and go back to the 3D view. The sketch can still be changed: double-click it in the timeline to open it again."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Terminer l’esquisse ».",
+        "en": "Sketch tab, “Finish Sketch”."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.finish"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Donner l'épaisseur",
+        "en": "Give it a thickness"
+      },
+      "texte": {
+        "fr": "L'extrusion pousse le rectangle sur 8 mm : le dessin devient un solide.",
+        "en": "Extrude pushes the rectangle by 8 mm: the drawing becomes a solid."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Extrusion » (touche E). L'esquisse est seule, elle est donc déjà choisie : tapez 8, puis « Terminé ».",
+        "en": "Model tab, “Extrude” (E key). There is only one sketch, so it is already selected: type 8, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.extrude"
+        },
+        {
+          "taper": "8"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "8 mm"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Percer le trou",
+        "en": "Drill the hole"
+      },
+      "texte": {
+        "fr": "Un trou de 10 mm de diamètre traverse la plaque en son centre. La plaque est finie.",
+        "en": "A 10 mm hole goes right through the centre of the plate. The plate is finished."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Perçage » (touche H). Cliquez au centre de la face du dessus, choisissez « Toutes » dans « Étendues », tapez 10 comme diamètre, puis « Terminé ».",
+        "en": "Model tab, “Hole” (H key). Click the centre of the top face, choose “All” in “Extents”, type 10 as the diameter, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.hole"
+        },
+        {
+          "point": [
+            0,
+            0,
+            8
+          ]
+        },
+        {
+          "cliquer": "dialog:Extents"
+        },
+        {
+          "cliquer": "dialog:Extents:All"
+        },
+        {
+          "cliquer": "dialog:Diameter"
+        },
+        {
+          "taper": "10"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.hole",
+          "params": {
+            "position": [
+              0,
+              0,
+              8
+            ],
+            "diameter": "10 mm",
+            "through_all": true
+          }
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites une plaque de 100 × 60 mm, épaisse de 10 mm. Percez-la en son centre d'un trou traversant de 12 mm de diamètre. L'esquisse doit être entièrement contrainte.",
+      "en": "Make a plate of 100 × 60 mm, 10 mm thick. Drill a 12 mm hole right through its centre. The sketch must be fully constrained."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          100,
+          60,
+          10
+        ]
+      },
+      {
+        "type": "trous",
+        "nombre": 1,
+        "diametre": 12,
+        "traversant": true,
+        "centre": true
+      },
+      {
+        "type": "volume",
+        "valeur": 58869.03
+      },
+      {
+        "type": "esquisses-contraintes"
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Changez maintenant une cote de l'esquisse : la plaque suit toute seule.",
+      "en": "Everything is right. Now change a dimension of the sketch: the plate follows by itself."
+    }
+  }
+}

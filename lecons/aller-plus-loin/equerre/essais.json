@@ -1,0 +1,384 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       0
+      ],
+      [
+       -60,
+       5
+      ],
+      [
+       -5,
+       5
+      ],
+      [
+       -5,
+       60
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "closed": true,
+     "infer": true
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l2"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l6"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "30 mm",
+     "direction": "symmetric"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      -35,
+      5
+     ],
+     "diameter": "6 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      -5,
+      35
+     ],
+     "diameter": "6 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.fillet",
+    "params": {
+     "edges": [
+      [
+       0,
+       -5,
+       5
+      ]
+     ],
+     "radius": "6 mm"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "sans-conge",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       0
+      ],
+      [
+       -60,
+       5
+      ],
+      [
+       -5,
+       5
+      ],
+      [
+       -5,
+       60
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "closed": true,
+     "infer": true
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l2"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l6"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "30 mm",
+     "direction": "symmetric"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      -35,
+      5
+     ],
+     "diameter": "6 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      -5,
+      35
+     ],
+     "diameter": "6 mm",
+     "through_all": true
+    }
+   }
+  ],
+  "fautes": [
+   "forme"
+  ]
+ },
+ {
+  "nom": "trous-trop-grands",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -60,
+       0
+      ],
+      [
+       -60,
+       5
+      ],
+      [
+       -5,
+       5
+      ],
+      [
+       -5,
+       60
+      ],
+      [
+       0,
+       60
+      ]
+     ],
+     "closed": true,
+     "infer": true
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l2"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l6"
+     ],
+     "value": "60 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "30 mm",
+     "direction": "symmetric"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      -35,
+      5
+     ],
+     "diameter": "8 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      -5,
+      35
+     ],
+     "diameter": "8 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.fillet",
+    "params": {
+     "edges": [
+      [
+       0,
+       -5,
+       5
+      ]
+     ],
+     "radius": "6 mm"
+    }
+   }
+  ],
+  "fautes": [
+   "diametre",
+   "diametre"
+  ]
+ }
+]

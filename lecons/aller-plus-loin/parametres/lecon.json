@@ -1,0 +1,334 @@
+{
+  "format": 1,
+  "id": "parametres",
+  "ordre": 100,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "Une pièce qui s'adapte",
+    "en": "A part that adapts"
+  },
+  "resume": {
+    "fr": "Donner un nom aux cotes, pour changer toute la pièce d'un seul chiffre.",
+    "en": "Give names to dimensions, to change the whole part with a single number."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Créer deux paramètres",
+        "en": "Create two parameters"
+      },
+      "texte": {
+        "fr": "Un paramètre est un nombre qui a un nom. On en crée deux : L, la longueur, qui vaut 80 mm, et H, l'épaisseur, qui vaut 8 mm.",
+        "en": "A parameter is a number with a name. We create two: L, the length, set to 80 mm, and H, the thickness, set to 8 mm."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Paramètres », « Ajouter un paramètre ». Tapez son nom, puis sa valeur.",
+        "en": "Model tab, “Parameters”, “Add parameter”. Type its name, then its value."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:parameters.change"
+        },
+        {
+          "cliquer": "dialog:table:parameters:add"
+        },
+        {
+          "taper": "L"
+        },
+        {
+          "touche": "Tab"
+        },
+        {
+          "taper": "80"
+        },
+        {
+          "touche": "Enter"
+        },
+        {
+          "taper": "H"
+        },
+        {
+          "touche": "Tab"
+        },
+        {
+          "taper": "8"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "parameters.add",
+          "params": {
+            "name": "L",
+            "expression": "80 mm"
+          }
+        },
+        {
+          "command": "parameters.add",
+          "params": {
+            "name": "H",
+            "expression": "8 mm"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Dessiner un rectangle",
+        "en": "Draw a rectangle"
+      },
+      "texte": {
+        "fr": "Un rectangle centré, comme d'habitude. Sa taille va dépendre des paramètres.",
+        "en": "A centred rectangle, as usual. Its size will depend on the parameters."
+      },
+      "ou": {
+        "fr": "L'appli refait ces étapes sans s'arrêter : vous les connaissez.",
+        "en": "The app goes through these steps without stopping: you know them already."
+      },
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        },
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              40,
+              20
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Coter avec le paramètre",
+        "en": "Dimension with the parameter"
+      },
+      "texte": {
+        "fr": "Dans une cote, on peut taper un nom ou un calcul à la place d'un nombre. La longueur sera L, et la largeur toujours la moitié : L / 2.",
+        "en": "In a dimension, you can type a name or a calculation instead of a number. The length will be L, and the width always half of it: L / 2."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Cote ». Tapez L pour le côté du bas, et L / 2 pour le côté gauche.",
+        "en": "Sketch tab, “Dimension”. Type L for the bottom side, and L / 2 for the left side."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.dimension"
+        },
+        {
+          "esquisse": [
+            -10,
+            -20
+          ]
+        },
+        {
+          "esquisse": [
+            -10,
+            -26
+          ]
+        },
+        {
+          "taper": "L"
+        },
+        {
+          "touche": "Enter"
+        },
+        {
+          "esquisse": [
+            -40,
+            8
+          ]
+        },
+        {
+          "esquisse": [
+            -46,
+            8
+          ]
+        },
+        {
+          "taper": "L / 2"
+        },
+        {
+          "touche": "Enter"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "L"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l4"
+            ],
+            "value": "L / 2"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Terminer l'esquisse",
+        "en": "Finish the sketch"
+      },
+      "texte": {
+        "fr": "L'esquisse mesure 80 × 40 mm.",
+        "en": "The sketch measures 80 × 40 mm."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Terminer l’esquisse ».",
+        "en": "Sketch tab, “Finish Sketch”."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.finish"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Extruder de H",
+        "en": "Extrude by H"
+      },
+      "texte": {
+        "fr": "Les noms marchent partout où l'on tape une valeur, même dans une extrusion.",
+        "en": "Names work everywhere you type a value, even in an extrusion."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Extrusion ». Tapez H, puis « Terminé ».",
+        "en": "Model tab, “Extrude”. Type H, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.extrude"
+        },
+        {
+          "taper": "H"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "H"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Changer un seul nombre",
+        "en": "Change a single number"
+      },
+      "texte": {
+        "fr": "L passe de 80 à 120 mm. La longueur change, et la largeur suit toute seule : 60 mm.",
+        "en": "L goes from 80 to 120 mm. The length changes, and the width follows by itself: 60 mm."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Paramètres ». Remplacez la valeur de L par 120.",
+        "en": "Model tab, “Parameters”. Replace the value of L with 120."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:parameters.change"
+        },
+        {
+          "cliquer": "param:L"
+        },
+        {
+          "taper": "120"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "parameters.change",
+          "params": {
+            "name": "L",
+            "expression": "120 mm"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Créez deux paramètres : L = 100 mm et H = 5 mm. Faites une plaque de longueur L, de largeur L / 2 et d'épaisseur H, en tapant ces noms dans les cotes.",
+      "en": "Create two parameters: L = 100 mm and H = 5 mm. Make a plate of length L, width L / 2 and thickness H, typing these names in the dimensions."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "parametres",
+        "noms": [
+          "L",
+          "H"
+        ]
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          100,
+          50,
+          5
+        ]
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 25000
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Changez L : vous avez une nouvelle pièce, sans rien redessiner.",
+      "en": "Everything is right. Change L: you get a new part without redrawing anything."
+    }
+  }
+}

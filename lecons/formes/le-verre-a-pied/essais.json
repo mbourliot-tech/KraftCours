@@ -1,0 +1,475 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       -6
+      ],
+      [
+       0,
+       -35
+      ],
+      [
+       18,
+       -35
+      ],
+      [
+       18,
+       -33
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       18,
+       -33
+      ],
+      [
+       6,
+       -30
+      ],
+      [
+       2,
+       -24
+      ],
+      [
+       2,
+       -12
+      ],
+      [
+       13,
+       0
+      ],
+      [
+       17,
+       14
+      ],
+      [
+       14,
+       35
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       14,
+       35
+      ],
+      [
+       13,
+       35
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       13,
+       35
+      ],
+      [
+       15,
+       14
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       0,
+       -6
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.revolve",
+    "params": {
+     "sketch": "Sketch1",
+     "axis": "l1"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "autre-ventre",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       -6
+      ],
+      [
+       0,
+       -35
+      ],
+      [
+       18,
+       -35
+      ],
+      [
+       18,
+       -33
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       18,
+       -33
+      ],
+      [
+       6,
+       -30
+      ],
+      [
+       2.5,
+       -24
+      ],
+      [
+       2.5,
+       -12
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       15,
+       14
+      ],
+      [
+       14,
+       35
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       14,
+       35
+      ],
+      [
+       13,
+       35
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       13,
+       35
+      ],
+      [
+       13.5,
+       14
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       0,
+       -6
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.revolve",
+    "params": {
+     "sketch": "Sketch1",
+     "axis": "l1"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "trop-haut",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       -6
+      ],
+      [
+       0,
+       -35
+      ],
+      [
+       18,
+       -35
+      ],
+      [
+       18,
+       -33
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       18,
+       -33
+      ],
+      [
+       6,
+       -30
+      ],
+      [
+       2,
+       -24
+      ],
+      [
+       2,
+       -12
+      ],
+      [
+       13,
+       0
+      ],
+      [
+       17,
+       14
+      ],
+      [
+       14,
+       40
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       14,
+       40
+      ],
+      [
+       13,
+       40
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       13,
+       40
+      ],
+      [
+       15,
+       14
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       0,
+       -6
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.revolve",
+    "params": {
+     "sketch": "Sketch1",
+     "axis": "l1"
+    }
+   }
+  ],
+  "fautes": [
+   "dimensions"
+  ]
+ },
+ {
+  "nom": "esquisse-seule",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       -6
+      ],
+      [
+       0,
+       -35
+      ],
+      [
+       18,
+       -35
+      ],
+      [
+       18,
+       -33
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       18,
+       -33
+      ],
+      [
+       6,
+       -30
+      ],
+      [
+       2,
+       -24
+      ],
+      [
+       2,
+       -12
+      ],
+      [
+       13,
+       0
+      ],
+      [
+       17,
+       14
+      ],
+      [
+       14,
+       35
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       14,
+       35
+      ],
+      [
+       13,
+       35
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.spline.fit_point",
+    "params": {
+     "points": [
+      [
+       13,
+       35
+      ],
+      [
+       15,
+       14
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       0,
+       -6
+      ]
+     ]
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   }
+  ],
+  "fautes": [
+   "aucun-corps"
+  ]
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "parameters.add",
+    "params": {
+     "name": "L",
+     "expression": "100 mm"
+    }
+   },
+   {
+    "command": "parameters.add",
+    "params": {
+     "name": "H",
+     "expression": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      50,
+      25
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "L"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "L / 2"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "H"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "sans-parametres",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      50,
+      25
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "100 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "50 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "5 mm"
+    }
+   }
+  ],
+  "fautes": [
+   "parametre",
+   "parametre"
+  ]
+ },
+ {
+  "nom": "mauvaise-longueur",
+  "commandes": [
+   {
+    "command": "parameters.add",
+    "params": {
+     "name": "L",
+     "expression": "80 mm"
+    }
+   },
+   {
+    "command": "parameters.add",
+    "params": {
+     "name": "H",
+     "expression": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      40,
+      20
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "L"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "L / 2"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "H"
+    }
+   }
+  ],
+  "fautes": [
+   "dimensions"
+  ]
+ }
+]

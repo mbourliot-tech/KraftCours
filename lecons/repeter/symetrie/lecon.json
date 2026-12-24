@@ -1,0 +1,250 @@
+{
+  "format": 1,
+  "id": "symetrie",
+  "ordre": 90,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "Le support symétrique",
+    "en": "The symmetrical mount"
+  },
+  "resume": {
+    "fr": "Faire un seul côté, et obtenir l'autre en miroir.",
+    "en": "Make one side, and get the other one as a mirror image."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Faire un seul côté",
+        "en": "Make one side"
+      },
+      "texte": {
+        "fr": "Une embase de 100 × 40 mm, et un seul plot percé, à 30 mm à gauche du centre.",
+        "en": "A base of 100 × 40 mm, with a single drilled boss, 30 mm to the left of the centre."
+      },
+      "ou": {
+        "fr": "L'appli refait ces étapes sans s'arrêter : vous les connaissez.",
+        "en": "The app goes through these steps without stopping: you know them already."
+      },
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        },
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              50,
+              20
+            ]
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "100 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l4"
+            ],
+            "value": "40 mm"
+          }
+        },
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "8 mm"
+          }
+        },
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": {
+              "face": [
+                45,
+                18,
+                8
+              ]
+            },
+            "project_edges": false
+          }
+        },
+        {
+          "command": "sketch.circle.center",
+          "params": {
+            "center": [
+              -30,
+              0
+            ],
+            "diameter": 20
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "c1"
+            ],
+            "value": "20 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "c1.center",
+              "origin"
+            ],
+            "value": "30 mm"
+          }
+        },
+        {
+          "command": "sketch.constraint.horizontal",
+          "params": {
+            "points": [
+              "c1.center",
+              "origin"
+            ]
+          }
+        },
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch2",
+            "distance": "12 mm",
+            "operation": "join"
+          }
+        },
+        {
+          "command": "solid.hole",
+          "params": {
+            "position": [
+              -30,
+              0,
+              20
+            ],
+            "diameter": "8 mm",
+            "through_all": true
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Copier en miroir",
+        "en": "Mirror it"
+      },
+      "texte": {
+        "fr": "La symétrie recopie le plot et son trou de l'autre côté du plan YZ, qui passe au milieu de la pièce. C'est pour cela qu'on dessine toujours centré sur l'origine.",
+        "en": "Mirror copies the boss and its hole to the other side of the YZ plane, which runs through the middle of the part. This is why we always draw centred on the origin."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Symétrie ». Type d'objet « Fonctions », cliquez sur le plot et le perçage dans l'historique, puis « Plan de symétrie » et le plan YZ.",
+        "en": "Model tab, “Mirror”. Object type “Features”, click the boss and the hole in the timeline, then “Mirror Plane” and the YZ plane."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.mirror"
+        },
+        {
+          "cliquer": "dialog:Object Type"
+        },
+        {
+          "cliquer": "dialog:Object Type:Features"
+        },
+        {
+          "cliquer": "timeline:Extrude2"
+        },
+        {
+          "cliquer": "timeline:Hole1"
+        },
+        {
+          "cliquer": "dialog:Mirror Plane"
+        },
+        {
+          "plan": "YZ"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.mirror",
+          "params": {
+            "features": [
+              "Extrude2",
+              "Hole1"
+            ],
+            "plane": "YZ"
+          }
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites une embase de 120 × 50 mm, épaisse de 10 mm. À 40 mm à gauche du centre, ajoutez un plot de 16 mm de diamètre, haut de 15 mm, percé de part en part à 6 mm, embase comprise. Copiez-le en miroir de l'autre côté.",
+      "en": "Make a base of 120 × 50 mm, 10 mm thick. 40 mm to the left of the centre, add a boss 16 mm in diameter and 15 mm high, with a 6 mm hole through it and the base. Mirror it to the other side."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          120,
+          50,
+          25
+        ]
+      },
+      {
+        "type": "trous",
+        "nombre": 2,
+        "diametre": 6,
+        "traversant": true,
+        "centre": false
+      },
+      {
+        "type": "ecart-des-trous",
+        "valeur": 80
+      },
+      {
+        "type": "volume",
+        "valeur": 64618.14
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Modifiez le plot de gauche : celui de droite suit.",
+      "en": "Everything is right. Edit the left boss: the right one follows."
+    }
+  }
+}

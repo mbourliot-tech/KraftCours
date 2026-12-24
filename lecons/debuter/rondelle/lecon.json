@@ -1,0 +1,298 @@
+{
+  "format": 1,
+  "id": "rondelle",
+  "ordre": 30,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "La rondelle",
+    "en": "The washer"
+  },
+  "resume": {
+    "fr": "Dessiner des cercles, et extruder seulement la matière entre les deux.",
+    "en": "Draw circles, and extrude only the material between them."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Créer une esquisse",
+        "en": "Create a sketch"
+      },
+      "texte": {
+        "fr": "Comme pour la plaque, on dessine à plat, sur le plan XY.",
+        "en": "As with the plate, we draw flat, on the XY plane."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Nouvelle esquisse », puis cliquez sur le plan XY.",
+        "en": "Model tab, “New Sketch”, then click the XY plane."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.create"
+        },
+        {
+          "plan": "XY"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Dessiner deux cercles",
+        "en": "Draw two circles"
+      },
+      "texte": {
+        "fr": "Les deux cercles ont le même centre, l'origine. Leur taille n'a pas d'importance pour l'instant : les cotes la fixeront.",
+        "en": "Both circles share the same centre, the origin. Their size does not matter yet: the dimensions will set it."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Cercle ». Cliquez sur l'origine, puis écartez-vous et cliquez. Recommencez pour le deuxième.",
+        "en": "Sketch tab, “Circle”. Click the origin, move away and click. Do it again for the second one."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.circle.center"
+        },
+        {
+          "esquisse": [
+            0,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            20,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            0,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            10,
+            0
+          ]
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.circle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "diameter": 40
+          }
+        },
+        {
+          "command": "sketch.circle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "diameter": 20
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Coter les diamètres",
+        "en": "Dimension the diameters"
+      },
+      "texte": {
+        "fr": "Sur un cercle, l'outil Cote donne le diamètre : 40 mm dehors, 20 mm dedans.",
+        "en": "On a circle, the Dimension tool gives the diameter: 40 mm outside, 20 mm inside."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Cote ». Cliquez sur un cercle, posez la cote, tapez sa valeur. Même chose pour l'autre.",
+        "en": "Sketch tab, “Dimension”. Click a circle, place the dimension, type its value. Same for the other one."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.dimension"
+        },
+        {
+          "esquisse": [
+            -14.142,
+            -14.142
+          ]
+        },
+        {
+          "esquisse": [
+            -24,
+            -24
+          ]
+        },
+        {
+          "taper": "40"
+        },
+        {
+          "touche": "Enter"
+        },
+        {
+          "esquisse": [
+            -7.071,
+            7.071
+          ]
+        },
+        {
+          "esquisse": [
+            -24,
+            18
+          ]
+        },
+        {
+          "taper": "20"
+        },
+        {
+          "touche": "Enter"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "c1"
+            ],
+            "value": "40 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "c2"
+            ],
+            "value": "20 mm"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Terminer l'esquisse",
+        "en": "Finish the sketch"
+      },
+      "texte": {
+        "fr": "L'esquisse est entièrement contrainte : on revient en 3D.",
+        "en": "The sketch is fully constrained: back to 3D."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Terminer l’esquisse ».",
+        "en": "Sketch tab, “Finish Sketch”."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.finish"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Extruder l'anneau",
+        "en": "Extrude the ring"
+      },
+      "texte": {
+        "fr": "L'esquisse contient deux zones : le disque du milieu et l'anneau. On ne donne de l'épaisseur qu'à l'anneau, et le trou se fait tout seul.",
+        "en": "The sketch holds two areas: the inner disc and the ring. We only give thickness to the ring, and the hole makes itself."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Extrusion ». Cliquez sur l'anneau, entre les deux cercles, tapez 4, puis « Terminé ».",
+        "en": "Model tab, “Extrude”. Click the ring, between the two circles, type 4, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.extrude"
+        },
+        {
+          "point": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "taper": "4"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "4 mm"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites une rondelle de 50 mm de diamètre extérieur et 25 mm de diamètre intérieur, épaisse de 3 mm.",
+      "en": "Make a washer with an outer diameter of 50 mm and an inner diameter of 25 mm, 3 mm thick."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          50,
+          50,
+          3
+        ]
+      },
+      {
+        "type": "trous",
+        "nombre": 1,
+        "diametre": 25,
+        "traversant": true,
+        "centre": true
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 4417.86
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Une esquisse peut contenir plusieurs zones : à vous de choisir celles qui deviennent de la matière.",
+      "en": "Everything is right. A sketch can hold several areas: you choose which ones become material."
+    }
+  }
+}

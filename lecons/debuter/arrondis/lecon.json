@@ -1,0 +1,263 @@
+{
+  "format": 1,
+  "id": "arrondis",
+  "ordre": 20,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "Arrondir et casser les bords",
+    "en": "Rounding and bevelling edges"
+  },
+  "resume": {
+    "fr": "Adoucir une pièce avec un congé, puis un chanfrein.",
+    "en": "Soften a part with a fillet, then a chamfer."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Préparer un bloc",
+        "en": "Prepare a block"
+      },
+      "texte": {
+        "fr": "On part d'un bloc de 80 × 50 mm, épais de 12 mm. Ses arêtes sont vives, donc désagréables à prendre en main.",
+        "en": "We start from a block of 80 × 50 mm, 12 mm thick. Its edges are sharp, so it is unpleasant to hold."
+      },
+      "ou": {
+        "fr": "L'appli refait ces étapes sans s'arrêter : vous les connaissez.",
+        "en": "The app goes through these steps without stopping: you know them already."
+      },
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        },
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              40,
+              25
+            ]
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "80 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l4"
+            ],
+            "value": "50 mm"
+          }
+        },
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "12 mm"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Arrondir les quatre coins",
+        "en": "Round the four corners"
+      },
+      "texte": {
+        "fr": "Un congé remplace une arête vive par un arrondi. On choisit les quatre arêtes verticales. La dernière est cachée derrière : il faut tourner la pièce pour l'atteindre.",
+        "en": "A fillet replaces a sharp edge with a round one. We pick the four vertical edges. The last one is hidden at the back, so we turn the part to reach it."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Congé ». Cliquez sur les arêtes, tournez la pièce pour la dernière, tapez 8 dans « Rayon », puis « Terminé ».",
+        "en": "Model tab, “Fillet”. Click the edges, turn the part for the last one, type 8 in “Radius”, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.fillet"
+        },
+        {
+          "point": [
+            40,
+            -25,
+            6
+          ]
+        },
+        {
+          "point": [
+            -40,
+            -25,
+            6
+          ]
+        },
+        {
+          "point": [
+            40,
+            25,
+            6
+          ]
+        },
+        {
+          "tourner": [
+            -135,
+            35
+          ]
+        },
+        {
+          "point": [
+            -40,
+            25,
+            6
+          ]
+        },
+        {
+          "cliquer": "dialog:Radius"
+        },
+        {
+          "taper": "8"
+        },
+        {
+          "cliquer": "dialog:ok"
+        },
+        {
+          "tourner": [
+            -45,
+            35
+          ]
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.fillet",
+          "params": {
+            "edges": [
+              [
+                40,
+                -25,
+                6
+              ],
+              [
+                -40,
+                -25,
+                6
+              ],
+              [
+                40,
+                25,
+                6
+              ],
+              [
+                -40,
+                25,
+                6
+              ]
+            ],
+            "radius": "8 mm"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Casser le bord du dessus",
+        "en": "Bevel the top edge"
+      },
+      "texte": {
+        "fr": "Un chanfrein coupe l'arête en biais. Un seul clic suffit : les coins arrondis relient les côtés, et l'outil suit tout le tour.",
+        "en": "A chamfer cuts the edge at an angle. One click is enough: the rounded corners join the sides, and the tool follows the whole outline."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Chanfrein ». Cliquez sur une arête du dessus, tapez 1 dans « Distance », puis « Terminé ».",
+        "en": "Model tab, “Chamfer”. Click a top edge, type 1 in “Distance”, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.chamfer"
+        },
+        {
+          "point": [
+            0,
+            -25,
+            12
+          ]
+        },
+        {
+          "cliquer": "dialog:Distance"
+        },
+        {
+          "taper": "1"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.chamfer",
+          "params": {
+            "edges": [
+              [
+                0,
+                -25,
+                12
+              ]
+            ],
+            "distance": "1 mm"
+          }
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites un bloc de 100 × 60 mm, épais de 10 mm. Arrondissez ses quatre coins verticaux avec un rayon de 8 mm, puis faites un chanfrein de 2 mm tout autour du dessus.",
+      "en": "Make a block of 100 × 60 mm, 10 mm thick. Round its four vertical corners with a radius of 8 mm, then add a 2 mm chamfer all around the top."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          100,
+          60,
+          10
+        ]
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 58846.47
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Retenez l'ordre : les grands congés d'abord, les petits chanfreins à la fin.",
+      "en": "Everything is right. Remember the order: large fillets first, small chamfers last."
+    }
+  }
+}

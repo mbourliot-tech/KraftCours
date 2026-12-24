@@ -1,0 +1,3 @@
+html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+div { position: absolute; inset: 9px; border: 5px solid #ffb020; border-radius: 50%; box-shadow: 0 0 9px #ffb020; animation: pouls .9s infinite; }
+@keyframes pouls { 50% { transform: scale(.82); } }

@@ -1,0 +1,192 @@
+{
+  "format": 1,
+  "id": "bride",
+  "ordre": 80,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "La bride",
+    "en": "The flange"
+  },
+  "resume": {
+    "fr": "Répartir des trous en cercle autour d'un axe.",
+    "en": "Spread holes in a circle around an axis."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Préparer le disque",
+        "en": "Prepare the disc"
+      },
+      "texte": {
+        "fr": "Un disque de 80 mm, épais de 8 mm, avec un trou central de 20 mm et un seul trou de vis de 8 mm, à 30 mm du centre.",
+        "en": "A disc of 80 mm, 8 mm thick, with a 20 mm central hole and a single 8 mm screw hole, 30 mm from the centre."
+      },
+      "ou": {
+        "fr": "L'appli refait ces étapes sans s'arrêter : vous les connaissez.",
+        "en": "The app goes through these steps without stopping: you know them already."
+      },
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        },
+        {
+          "command": "sketch.circle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "diameter": 80
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "c1"
+            ],
+            "value": "80 mm"
+          }
+        },
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "8 mm"
+          }
+        },
+        {
+          "command": "solid.hole",
+          "params": {
+            "position": [
+              0,
+              0,
+              8
+            ],
+            "diameter": "20 mm",
+            "through_all": true
+          }
+        },
+        {
+          "command": "solid.hole",
+          "params": {
+            "position": [
+              30,
+              0,
+              8
+            ],
+            "diameter": "8 mm",
+            "through_all": true
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Répéter autour de l'axe",
+        "en": "Repeat around the axis"
+      },
+      "texte": {
+        "fr": "La répétition circulaire répartit six trous sur un tour complet. L'axe se prend sur le bord rond du disque : SolidCraft en trouve le centre.",
+        "en": "The circular pattern spreads six holes over a full turn. The axis comes from the round side of the disc: SolidCraft finds its centre."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Répétition », type « Circulaire ». Type d'objet « Fonctions », cliquez sur le trou de vis dans l'historique, puis « Axe » et le bord du disque. Quantité : 6.",
+        "en": "Model tab, “Pattern”, type “Circular”. Object type “Features”, click the screw hole in the timeline, then “Axis” and the side of the disc. Quantity: 6."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.pattern.rectangular"
+        },
+        {
+          "cliquer": "dialog:Type"
+        },
+        {
+          "cliquer": "dialog:Type:Circular"
+        },
+        {
+          "cliquer": "dialog:Object Type"
+        },
+        {
+          "cliquer": "dialog:Object Type:Features"
+        },
+        {
+          "cliquer": "timeline:Hole2"
+        },
+        {
+          "cliquer": "dialog:Axis"
+        },
+        {
+          "point": [
+            28.284,
+            -28.284,
+            4
+          ]
+        },
+        {
+          "cliquer": "dialog:Quantity"
+        },
+        {
+          "taper": "6"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.pattern.circular",
+          "params": {
+            "features": [
+              "Hole2"
+            ],
+            "axis": "Z",
+            "count": 6
+          }
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites une bride de 100 mm de diamètre, épaisse de 10 mm. Percez un trou central de 30 mm, puis huit trous de 9 mm répartis en cercle, à 38 mm du centre.",
+      "en": "Make a flange 100 mm in diameter, 10 mm thick. Drill a 30 mm central hole, then eight 9 mm holes spread in a circle, 38 mm from the centre."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          100,
+          100,
+          10
+        ]
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 66381.85
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Pour passer de 8 à 12 trous, il suffit de changer la quantité.",
+      "en": "Everything is right. To go from 8 to 12 holes, just change the quantity."
+    }
+  }
+}

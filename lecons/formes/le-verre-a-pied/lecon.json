@@ -1,0 +1,1133 @@
+{
+ "format": 1,
+ "id": "le-verre-a-pied",
+ "ordre": 45,
+ "solidcraft": "0.71.0",
+ "titre": {
+  "fr": "Le verre à pied",
+  "en": "The stem glass"
+ },
+ "resume": {
+  "fr": "Dessiner un profil avec des splines, puis le faire tourner.",
+  "en": "Draw a profile with splines, then spin it."
+ },
+ "etapes": [
+  {
+   "commandes": [
+    {
+     "command": "timeline.add",
+     "params": {
+      "feature": {
+       "id": 1,
+       "name": "Sketch1",
+       "plane": {
+        "name": "YZ",
+        "type": "origin"
+       },
+       "sketch": {
+        "constraints": [],
+        "counters": {},
+        "curves": [],
+        "points": [
+         {
+          "fixed": true,
+          "id": "origin",
+          "pos": [
+           0,
+           0
+          ]
+         }
+        ]
+       },
+       "suppressed": false,
+       "type": "sketch"
+      }
+     }
+    },
+    {
+     "command": "sketch.edit",
+     "params": {
+      "sketch": "Sketch1"
+     }
+    }
+   ],
+   "gestes": [
+    {
+     "cliquer": "toolbar:sketch.create"
+    },
+    {
+     "plan": "YZ"
+    }
+   ],
+   "ou": {
+    "fr": "Bouton « Esquisse », puis le plan vertical YZ.",
+    "en": "“Sketch” button, then the vertical YZ plane."
+   },
+   "texte": {
+    "fr": "Le verre est rond : on dessine seulement la moitié de sa coupe, sur le plan de côté.",
+    "en": "The glass is round: we draw only half of its section, on the side plane."
+   },
+   "titre": {
+    "fr": "Créer une esquisse",
+    "en": "Create a sketch"
+   }
+  },
+  {
+   "commandes": [
+    {
+     "command": "timeline.delete",
+     "params": {
+      "features": [
+       1
+      ]
+     }
+    },
+    {
+     "command": "timeline.add",
+     "params": {
+      "feature": {
+       "id": 1,
+       "name": "Sketch1",
+       "plane": {
+        "name": "YZ",
+        "type": "origin"
+       },
+       "sketch": {
+        "constraints": [
+         {
+          "id": "k1",
+          "l": 0,
+          "type": "vertical"
+         },
+         {
+          "id": "k2",
+          "l": 1,
+          "type": "horizontal"
+         },
+         {
+          "id": "k3",
+          "l": 2,
+          "type": "vertical"
+         }
+        ],
+        "counters": {
+         "k": 3,
+         "l": 3
+        },
+        "curves": [
+         {
+          "a": 1,
+          "b": 2,
+          "construction": false,
+          "id": "l1",
+          "type": "line"
+         },
+         {
+          "a": 2,
+          "b": 3,
+          "construction": false,
+          "id": "l2",
+          "type": "line"
+         },
+         {
+          "a": 3,
+          "b": 4,
+          "construction": false,
+          "id": "l3",
+          "type": "line"
+         }
+        ],
+        "points": [
+         {
+          "fixed": true,
+          "id": "origin",
+          "pos": [
+           0,
+           0
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.start",
+          "pos": [
+           0,
+           -6
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.end",
+          "pos": [
+           1.7757378587636622e-15,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l2.end",
+          "pos": [
+           18,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l3.end",
+          "pos": [
+           18,
+           -33
+          ]
+         }
+        ]
+       },
+       "suppressed": false,
+       "type": "sketch"
+      }
+     }
+    },
+    {
+     "command": "sketch.edit",
+     "params": {
+      "sketch": "Sketch1"
+     }
+    }
+   ],
+   "gestes": [
+    {
+     "cliquer": "toolbar:sketch.line"
+    },
+    {
+     "esquisse": [
+      0,
+      -6
+     ]
+    },
+    {
+     "esquisse": [
+      0,
+      -35
+     ]
+    },
+    {
+     "esquisse": [
+      18,
+      -35
+     ]
+    },
+    {
+     "esquisse": [
+      18,
+      -33
+     ]
+    }
+   ],
+   "ou": {
+    "fr": "Outil « Ligne ». Échap pour finir.",
+    "en": "“Line” tool. Escape to finish."
+   },
+   "texte": {
+    "fr": "Trois traits : l'axe au centre, le dessous du pied, puis sa petite épaisseur.",
+    "en": "Three lines: the axis in the middle, the bottom of the foot, then its small thickness."
+   },
+   "titre": {
+    "fr": "Tracer l'axe et le pied",
+    "en": "Draw the axis and the foot"
+   }
+  },
+  {
+   "commandes": [
+    {
+     "command": "timeline.delete",
+     "params": {
+      "features": [
+       1
+      ]
+     }
+    },
+    {
+     "command": "timeline.add",
+     "params": {
+      "feature": {
+       "id": 1,
+       "name": "Sketch1",
+       "plane": {
+        "name": "YZ",
+        "type": "origin"
+       },
+       "sketch": {
+        "constraints": [
+         {
+          "id": "k1",
+          "l": 0,
+          "type": "vertical"
+         },
+         {
+          "id": "k2",
+          "l": 1,
+          "type": "horizontal"
+         },
+         {
+          "id": "k3",
+          "l": 2,
+          "type": "vertical"
+         }
+        ],
+        "counters": {
+         "k": 3,
+         "l": 3,
+         "p": 6,
+         "s": 1
+        },
+        "curves": [
+         {
+          "a": 1,
+          "b": 2,
+          "construction": false,
+          "id": "l1",
+          "type": "line"
+         },
+         {
+          "a": 2,
+          "b": 3,
+          "construction": false,
+          "id": "l2",
+          "type": "line"
+         },
+         {
+          "a": 3,
+          "b": 4,
+          "construction": false,
+          "id": "l3",
+          "type": "line"
+         },
+         {
+          "construction": false,
+          "degree": 3,
+          "id": "s1",
+          "pts": [
+           4,
+           5,
+           6,
+           7,
+           8,
+           9,
+           10
+          ],
+          "type": "spline"
+         }
+        ],
+        "points": [
+         {
+          "fixed": true,
+          "id": "origin",
+          "pos": [
+           0,
+           0
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.start",
+          "pos": [
+           0,
+           -6
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.end",
+          "pos": [
+           1.7757378587636622e-15,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l2.end",
+          "pos": [
+           18,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l3.end",
+          "pos": [
+           18,
+           -33
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p1",
+          "pos": [
+           6,
+           -30
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p2",
+          "pos": [
+           2,
+           -24
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p3",
+          "pos": [
+           2,
+           -12
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p4",
+          "pos": [
+           13,
+           0
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p5",
+          "pos": [
+           17,
+           14
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p6",
+          "pos": [
+           14,
+           35
+          ]
+         }
+        ]
+       },
+       "suppressed": false,
+       "type": "sketch"
+      }
+     }
+    },
+    {
+     "command": "sketch.edit",
+     "params": {
+      "sketch": "Sketch1"
+     }
+    }
+   ],
+   "gestes": [
+    {
+     "cliquer": "toolbar:sketch.spline.fit_point"
+    },
+    {
+     "esquisse": [
+      18,
+      -33
+     ]
+    },
+    {
+     "esquisse": [
+      6,
+      -30
+     ]
+    },
+    {
+     "esquisse": [
+      2,
+      -24
+     ]
+    },
+    {
+     "esquisse": [
+      2,
+      -12
+     ]
+    },
+    {
+     "esquisse": [
+      13,
+      0
+     ]
+    },
+    {
+     "esquisse": [
+      17,
+      14
+     ]
+    },
+    {
+     "esquisse": [
+      14,
+      35
+     ]
+    },
+    {
+     "touche": "Enter"
+    }
+   ],
+   "ou": {
+    "fr": "Menu « Créer », « Spline », points de passage. Entrée pour finir.",
+    "en": "“Create” menu, “Spline”, fit points. Enter to finish."
+   },
+   "texte": {
+    "fr": "Une spline est une courbe souple qui passe par les points cliqués. Peu de points donnent une belle courbe.",
+    "en": "A spline is a smooth curve that goes through the points you click. A few points make a nice curve."
+   },
+   "titre": {
+    "fr": "L'extérieur, avec une spline",
+    "en": "The outside, with a spline"
+   }
+  },
+  {
+   "commandes": [
+    {
+     "command": "timeline.delete",
+     "params": {
+      "features": [
+       1
+      ]
+     }
+    },
+    {
+     "command": "timeline.add",
+     "params": {
+      "feature": {
+       "id": 1,
+       "name": "Sketch1",
+       "plane": {
+        "name": "YZ",
+        "type": "origin"
+       },
+       "sketch": {
+        "constraints": [
+         {
+          "id": "k1",
+          "l": 0,
+          "type": "vertical"
+         },
+         {
+          "id": "k2",
+          "l": 1,
+          "type": "horizontal"
+         },
+         {
+          "id": "k3",
+          "l": 2,
+          "type": "vertical"
+         },
+         {
+          "id": "k4",
+          "l": 4,
+          "type": "horizontal"
+         }
+        ],
+        "counters": {
+         "k": 4,
+         "l": 4,
+         "p": 6,
+         "s": 1
+        },
+        "curves": [
+         {
+          "a": 1,
+          "b": 2,
+          "construction": false,
+          "id": "l1",
+          "type": "line"
+         },
+         {
+          "a": 2,
+          "b": 3,
+          "construction": false,
+          "id": "l2",
+          "type": "line"
+         },
+         {
+          "a": 3,
+          "b": 4,
+          "construction": false,
+          "id": "l3",
+          "type": "line"
+         },
+         {
+          "construction": false,
+          "degree": 3,
+          "id": "s1",
+          "pts": [
+           4,
+           5,
+           6,
+           7,
+           8,
+           9,
+           10
+          ],
+          "type": "spline"
+         },
+         {
+          "a": 10,
+          "b": 11,
+          "construction": false,
+          "id": "l4",
+          "type": "line"
+         }
+        ],
+        "points": [
+         {
+          "fixed": true,
+          "id": "origin",
+          "pos": [
+           0,
+           0
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.start",
+          "pos": [
+           0,
+           -6
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.end",
+          "pos": [
+           1.7757378587636622e-15,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l2.end",
+          "pos": [
+           18,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l3.end",
+          "pos": [
+           18,
+           -33
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p1",
+          "pos": [
+           6,
+           -30
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p2",
+          "pos": [
+           2,
+           -24
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p3",
+          "pos": [
+           2,
+           -12
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p4",
+          "pos": [
+           13,
+           0
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p5",
+          "pos": [
+           17,
+           14
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p6",
+          "pos": [
+           14,
+           35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l4.end",
+          "pos": [
+           13,
+           35
+          ]
+         }
+        ]
+       },
+       "suppressed": false,
+       "type": "sketch"
+      }
+     }
+    },
+    {
+     "command": "sketch.edit",
+     "params": {
+      "sketch": "Sketch1"
+     }
+    }
+   ],
+   "gestes": [
+    {
+     "cliquer": "toolbar:sketch.line"
+    },
+    {
+     "esquisse": [
+      14,
+      35
+     ]
+    },
+    {
+     "esquisse": [
+      13,
+      35
+     ]
+    }
+   ],
+   "ou": {
+    "fr": "Outil « Ligne », depuis le bout de la spline.",
+    "en": "“Line” tool, from the end of the spline."
+   },
+   "texte": {
+    "fr": "Un petit trait donne l'épaisseur du verre au bord.",
+    "en": "A short line gives the thickness of the glass at the rim."
+   },
+   "titre": {
+    "fr": "Tracer le bord",
+    "en": "Draw the rim"
+   }
+  },
+  {
+   "commandes": [
+    {
+     "command": "timeline.delete",
+     "params": {
+      "features": [
+       1
+      ]
+     }
+    },
+    {
+     "command": "timeline.add",
+     "params": {
+      "feature": {
+       "id": 1,
+       "name": "Sketch1",
+       "plane": {
+        "name": "YZ",
+        "type": "origin"
+       },
+       "sketch": {
+        "constraints": [
+         {
+          "id": "k1",
+          "l": 0,
+          "type": "vertical"
+         },
+         {
+          "id": "k2",
+          "l": 1,
+          "type": "horizontal"
+         },
+         {
+          "id": "k3",
+          "l": 2,
+          "type": "vertical"
+         },
+         {
+          "id": "k4",
+          "l": 4,
+          "type": "horizontal"
+         }
+        ],
+        "counters": {
+         "k": 4,
+         "l": 4,
+         "p": 8,
+         "s": 2
+        },
+        "curves": [
+         {
+          "a": 1,
+          "b": 2,
+          "construction": false,
+          "id": "l1",
+          "type": "line"
+         },
+         {
+          "a": 2,
+          "b": 3,
+          "construction": false,
+          "id": "l2",
+          "type": "line"
+         },
+         {
+          "a": 3,
+          "b": 4,
+          "construction": false,
+          "id": "l3",
+          "type": "line"
+         },
+         {
+          "construction": false,
+          "degree": 3,
+          "id": "s1",
+          "pts": [
+           4,
+           5,
+           6,
+           7,
+           8,
+           9,
+           10
+          ],
+          "type": "spline"
+         },
+         {
+          "a": 10,
+          "b": 11,
+          "construction": false,
+          "id": "l4",
+          "type": "line"
+         },
+         {
+          "construction": false,
+          "degree": 3,
+          "id": "s2",
+          "pts": [
+           11,
+           12,
+           13,
+           1
+          ],
+          "type": "spline"
+         }
+        ],
+        "points": [
+         {
+          "fixed": true,
+          "id": "origin",
+          "pos": [
+           0,
+           0
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.start",
+          "pos": [
+           0,
+           -6
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l1.end",
+          "pos": [
+           1.7757378587636622e-15,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l2.end",
+          "pos": [
+           18,
+           -35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l3.end",
+          "pos": [
+           18,
+           -33
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p1",
+          "pos": [
+           6,
+           -30
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p2",
+          "pos": [
+           2,
+           -24
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p3",
+          "pos": [
+           2,
+           -12
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p4",
+          "pos": [
+           13,
+           0
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p5",
+          "pos": [
+           17,
+           14
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p6",
+          "pos": [
+           14,
+           35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "l4.end",
+          "pos": [
+           13,
+           35
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p7",
+          "pos": [
+           15,
+           14
+          ]
+         },
+         {
+          "fixed": false,
+          "id": "p8",
+          "pos": [
+           12,
+           1
+          ]
+         }
+        ]
+       },
+       "suppressed": false,
+       "type": "sketch"
+      }
+     }
+    },
+    {
+     "command": "sketch.edit",
+     "params": {
+      "sketch": "Sketch1"
+     }
+    }
+   ],
+   "gestes": [
+    {
+     "cliquer": "toolbar:sketch.spline.fit_point"
+    },
+    {
+     "esquisse": [
+      13,
+      35
+     ]
+    },
+    {
+     "esquisse": [
+      15,
+      14
+     ]
+    },
+    {
+     "esquisse": [
+      12,
+      1
+     ]
+    },
+    {
+     "esquisse": [
+      0,
+      -6
+     ]
+    },
+    {
+     "touche": "Enter"
+    }
+   ],
+   "ou": {
+    "fr": "Menu « Créer », « Spline ». Finissez sur le haut de l'axe.",
+    "en": "“Create” menu, “Spline”. End on the top of the axis."
+   },
+   "texte": {
+    "fr": "La seconde spline descend dans le verre et rejoint l'axe. Le contour est alors fermé.",
+    "en": "The second spline goes down into the glass and meets the axis. The outline is now closed."
+   },
+   "titre": {
+    "fr": "L'intérieur, avec une autre spline",
+    "en": "The inside, with another spline"
+   }
+  },
+  {
+   "commandes": [
+    {
+     "command": "sketch.finish",
+     "params": {}
+    },
+    {
+     "command": "view.home",
+     "params": {}
+    }
+   ],
+   "gestes": [
+    {
+     "cliquer": "toolbar:sketch.finish"
+    }
+   ],
+   "ou": {
+    "fr": "Bouton « Terminer l'esquisse ».",
+    "en": "“Finish Sketch” button."
+   },
+   "texte": {
+    "fr": "Le contour est fermé : on peut en faire un solide.",
+    "en": "The outline is closed: we can turn it into a solid."
+   },
+   "titre": {
+    "fr": "Terminer l'esquisse",
+    "en": "Finish the sketch"
+   }
+  },
+  {
+   "commandes": [
+    {
+     "command": "timeline.add",
+     "params": {
+      "feature": {
+       "angle": "360 deg",
+       "axis": {
+        "curve": "l1",
+        "type": "sketch_line"
+       },
+       "body_names": [
+        "Body1"
+       ],
+       "convention": "sketch_normal",
+       "id": 2,
+       "join_profile_arcs": true,
+       "join_profile_curves": true,
+       "name": "Revolve1",
+       "operation": "new_body",
+       "param_names": [
+        "d1"
+       ],
+       "profiles": {
+        "profiles": [
+         {
+          "holes": [],
+          "outer": [
+           "l1",
+           "l2",
+           "l3",
+           "l4",
+           "s1",
+           "s2"
+          ]
+         }
+        ],
+        "type": "whole_boundaries"
+       },
+       "sketch": 1,
+       "suppressed": false,
+       "type": "revolve"
+      }
+     }
+    },
+    {
+     "command": "view.home",
+     "params": {}
+    }
+   ],
+   "gestes": [
+    {
+     "cliquer": "toolbar:solid.revolve"
+    },
+    {
+     "cliquer": "dialog:Axis"
+    },
+    {
+     "point": [
+      0,
+      0,
+      -20.5
+     ]
+    },
+    {
+     "cliquer": "dialog:ok"
+    }
+   ],
+   "ou": {
+    "fr": "Bouton « Révolution », champ « Axe », puis le trait du centre.",
+    "en": "“Revolve” button, “Axis” field, then the line in the middle."
+   },
+   "texte": {
+    "fr": "La révolution fait tourner le profil autour de l'axe : le verre apparaît.",
+    "en": "The revolve spins the profile around the axis: the glass appears."
+   },
+   "titre": {
+    "fr": "Faire tourner le profil",
+    "en": "Spin the profile"
+   }
+  }
+ ],
+ "exercice": {
+  "controles": [
+   {
+    "nombre": 1,
+    "type": "corps"
+   },
+   {
+    "type": "dimensions",
+    "valeurs": [
+     70,
+     36,
+     36
+    ]
+   }
+  ],
+  "enonce": {
+   "fr": "Dessinez un verre à pied de 70 mm de haut, avec un pied de 36 mm de diamètre. Le ventre est libre, mais moins large que le pied. Utilisez deux splines et une révolution.",
+   "en": "Draw a stem glass 70 mm high, with a foot 36 mm in diameter. The bowl is up to you, but narrower than the foot. Use two splines and one revolve."
+  },
+  "reussi": {
+   "fr": "Beau travail ! Changez un point de la spline : le verre suit.",
+   "en": "Well done! Move a point of the spline: the glass follows."
+  }
+ }
+}

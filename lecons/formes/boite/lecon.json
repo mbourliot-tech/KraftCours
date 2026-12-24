@@ -1,0 +1,193 @@
+{
+  "format": 1,
+  "id": "boite",
+  "ordre": 60,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "La boîte",
+    "en": "The box"
+  },
+  "resume": {
+    "fr": "Vider un bloc d'un seul coup, avec des parois d'épaisseur égale.",
+    "en": "Hollow out a block in one go, with walls of equal thickness."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Préparer un bloc arrondi",
+        "en": "Prepare a rounded block"
+      },
+      "texte": {
+        "fr": "On part d'un bloc de 80 × 50 mm, haut de 30 mm, aux coins arrondis à 6 mm. Arrondir avant de vider donne des parois régulières jusque dans les coins.",
+        "en": "We start from a block of 80 × 50 mm, 30 mm high, with corners rounded to 6 mm. Rounding before hollowing gives even walls, corners included."
+      },
+      "ou": {
+        "fr": "L'appli refait ces étapes sans s'arrêter : vous les connaissez.",
+        "en": "The app goes through these steps without stopping: you know them already."
+      },
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        },
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              40,
+              25
+            ]
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "80 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l4"
+            ],
+            "value": "50 mm"
+          }
+        },
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "30 mm"
+          }
+        },
+        {
+          "command": "solid.fillet",
+          "params": {
+            "edges": [
+              [
+                40,
+                -25,
+                15
+              ],
+              [
+                -40,
+                -25,
+                15
+              ],
+              [
+                40,
+                25,
+                15
+              ],
+              [
+                -40,
+                25,
+                15
+              ]
+            ],
+            "radius": "6 mm"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Vider le bloc",
+        "en": "Hollow out the block"
+      },
+      "texte": {
+        "fr": "La coque garde une paroi de 2 mm partout, et ouvre la face que l'on choisit. Pour une boîte, c'est le dessus.",
+        "en": "Shell keeps a 2 mm wall everywhere, and opens the face you pick. For a box, that is the top."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Coque ». Cliquez sur la face du dessus, tapez 2 dans « Épaisseur », puis « OK ».",
+        "en": "Model tab, “Shell”. Click the top face, type 2 in “Thickness”, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.shell"
+        },
+        {
+          "point": [
+            0,
+            0,
+            30
+          ]
+        },
+        {
+          "cliquer": "dialog:Thickness"
+        },
+        {
+          "taper": "2"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.shell",
+          "params": {
+            "faces": [
+              [
+                0,
+                0,
+                30
+              ]
+            ],
+            "thickness": "2 mm"
+          }
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites une boîte ouverte de 100 × 60 mm, haute de 40 mm. Coins verticaux arrondis à 8 mm, parois et fond de 3 mm.",
+      "en": "Make an open box of 100 × 60 mm, 40 mm high. Vertical corners rounded to 8 mm, walls and bottom 3 mm thick."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          100,
+          60,
+          40
+        ]
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 50784.5
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. C'est la base de presque tous les boîtiers à imprimer en 3D.",
+      "en": "Everything is right. This is the basis of almost every enclosure you can 3D print."
+    }
+  }
+}

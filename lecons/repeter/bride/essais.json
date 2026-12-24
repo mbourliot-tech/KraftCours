@@ -1,0 +1,234 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 100
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "100 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "10 mm"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      0,
+      10
+     ],
+     "diameter": "30 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      38,
+      0,
+      10
+     ],
+     "diameter": "9 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.pattern.circular",
+    "params": {
+     "features": [
+      "Hole2"
+     ],
+     "axis": "Z",
+     "count": 8
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "six-trous",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 100
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "100 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "10 mm"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      0,
+      10
+     ],
+     "diameter": "30 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      38,
+      0,
+      10
+     ],
+     "diameter": "9 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.pattern.circular",
+    "params": {
+     "features": [
+      "Hole2"
+     ],
+     "axis": "Z",
+     "count": 6
+    }
+   }
+  ],
+  "fautes": [
+   "forme"
+  ]
+ },
+ {
+  "nom": "disque-trop-petit",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "diameter": 90
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "90 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "10 mm"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      0,
+      0,
+      10
+     ],
+     "diameter": "30 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      38,
+      0,
+      10
+     ],
+     "diameter": "9 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.pattern.circular",
+    "params": {
+     "features": [
+      "Hole2"
+     ],
+     "axis": "Z",
+     "count": 8
+    }
+   }
+  ],
+  "fautes": [
+   "dimensions"
+  ]
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       30,
+       5
+      ],
+      [
+       10,
+       5
+      ],
+      [
+       10,
+       40
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "closed": true,
+     "infer": true
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "30 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l2"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "10 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l6"
+     ],
+     "value": "40 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.revolve",
+    "params": {
+     "sketch": "Sketch1",
+     "axis": "l6"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "haut-trop-fin",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       30,
+       5
+      ],
+      [
+       8,
+       5
+      ],
+      [
+       8,
+       40
+      ],
+      [
+       0,
+       40
+      ]
+     ],
+     "closed": true,
+     "infer": true
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "30 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l2"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "8 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l6"
+     ],
+     "value": "40 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.revolve",
+    "params": {
+     "sketch": "Sketch1",
+     "axis": "l6"
+    }
+   }
+  ],
+  "fautes": [
+   "forme"
+  ]
+ },
+ {
+  "nom": "trop-court",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "YZ"
+    }
+   },
+   {
+    "command": "sketch.line",
+    "params": {
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       30,
+       5
+      ],
+      [
+       10,
+       5
+      ],
+      [
+       10,
+       30
+      ],
+      [
+       0,
+       30
+      ]
+     ],
+     "closed": true,
+     "infer": true
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "30 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l2"
+     ],
+     "value": "5 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l5"
+     ],
+     "value": "10 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l6"
+     ],
+     "value": "30 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.revolve",
+    "params": {
+     "sketch": "Sketch1",
+     "axis": "l6"
+    }
+   }
+  ],
+  "fautes": [
+   "dimensions"
+  ]
+ }
+]

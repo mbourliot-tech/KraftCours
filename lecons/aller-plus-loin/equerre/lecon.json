@@ -1,0 +1,506 @@
+{
+  "format": 1,
+  "id": "equerre",
+  "ordre": 110,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "L'équerre, pièce complète",
+    "en": "The bracket, a complete part"
+  },
+  "resume": {
+    "fr": "Tout réunir : profil, extrusion, perçages et congé.",
+    "en": "Bring it all together: profile, extrusion, holes and fillet."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Une esquisse de côté",
+        "en": "A sketch from the side"
+      },
+      "texte": {
+        "fr": "Une équerre se dessine de profil : son contour en L apparaît d'un seul coup. On prend donc le plan YZ.",
+        "en": "A bracket is drawn from the side: its L-shaped outline shows at once. So we use the YZ plane."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Nouvelle esquisse », puis cliquez sur le plan YZ.",
+        "en": "Model tab, “New Sketch”, then click the YZ plane."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.create"
+        },
+        {
+          "plan": "YZ"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "YZ"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Tracer le L",
+        "en": "Trace the L"
+      },
+      "texte": {
+        "fr": "Six clics pour les six coins, puis un clic sur le premier pour fermer le contour.",
+        "en": "Six clicks for the six corners, then one on the first to close the outline."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Ligne ». Partez de l'origine et suivez le contour.",
+        "en": "Sketch tab, “Line”. Start from the origin and follow the outline."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.line"
+        },
+        {
+          "esquisse": [
+            0,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            -40,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            -40,
+            6
+          ]
+        },
+        {
+          "esquisse": [
+            -6,
+            6
+          ]
+        },
+        {
+          "esquisse": [
+            -6,
+            40
+          ]
+        },
+        {
+          "esquisse": [
+            0,
+            40
+          ]
+        },
+        {
+          "esquisse": [
+            0,
+            0
+          ]
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.line",
+          "params": {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                -40,
+                0
+              ],
+              [
+                -40,
+                6
+              ],
+              [
+                -6,
+                6
+              ],
+              [
+                -6,
+                40
+              ],
+              [
+                0,
+                40
+              ]
+            ],
+            "closed": true,
+            "infer": true
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Coter le L",
+        "en": "Dimension the L"
+      },
+      "texte": {
+        "fr": "Deux longueurs de 40 mm et deux épaisseurs de 6 mm : le profil est entièrement contraint.",
+        "en": "Two lengths of 40 mm and two thicknesses of 6 mm: the profile is fully constrained."
+      },
+      "ou": {
+        "fr": "Onglet Esquisse, « Cote ». Cotez les deux grands côtés à 40, et les deux bouts à 6.",
+        "en": "Sketch tab, “Dimension”. Set the two long sides to 40, and the two ends to 6."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.dimension"
+        },
+        {
+          "esquisse": [
+            -20,
+            0
+          ]
+        },
+        {
+          "esquisse": [
+            -20,
+            -6
+          ]
+        },
+        {
+          "taper": "40"
+        },
+        {
+          "touche": "Enter"
+        },
+        {
+          "esquisse": [
+            -40,
+            3
+          ]
+        },
+        {
+          "esquisse": [
+            -47,
+            3
+          ]
+        },
+        {
+          "taper": "6"
+        },
+        {
+          "touche": "Enter"
+        },
+        {
+          "esquisse": [
+            -3,
+            40
+          ]
+        },
+        {
+          "esquisse": [
+            -14,
+            36
+          ]
+        },
+        {
+          "taper": "6"
+        },
+        {
+          "touche": "Enter"
+        },
+        {
+          "esquisse": [
+            0,
+            20
+          ]
+        },
+        {
+          "esquisse": [
+            7,
+            20
+          ]
+        },
+        {
+          "taper": "40"
+        },
+        {
+          "touche": "Enter"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "40 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l2"
+            ],
+            "value": "6 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l5"
+            ],
+            "value": "6 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l6"
+            ],
+            "value": "40 mm"
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Donner la largeur",
+        "en": "Give it width"
+      },
+      "texte": {
+        "fr": "On extrude de 40 mm, en partage égal de chaque côté du plan : la pièce reste centrée, ce qui aide à placer les trous.",
+        "en": "We extrude by 40 mm, split evenly on both sides of the plane: the part stays centred, which helps to place the holes."
+      },
+      "ou": {
+        "fr": "Terminez l'esquisse, puis « Extrusion ». Direction « Symétrique », tapez 40, puis « Terminé ».",
+        "en": "Finish the sketch, then “Extrude”. Direction “Symmetric”, type 40, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:sketch.finish"
+        },
+        {
+          "cliquer": "toolbar:solid.extrude"
+        },
+        {
+          "cliquer": "dialog:Direction"
+        },
+        {
+          "cliquer": "dialog:Direction:Symmetric"
+        },
+        {
+          "cliquer": "dialog:Distance"
+        },
+        {
+          "taper": "40"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "40 mm",
+            "direction": "symmetric"
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Percer les deux ailes",
+        "en": "Drill both wings"
+      },
+      "texte": {
+        "fr": "Un trou de 8 mm par aile, pour les vis.",
+        "en": "One 8 mm hole in each wing, for the screws."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Perçage ». Cliquez sur une aile, « Toutes » dans « Étendues », 8 comme diamètre, puis « Terminé ». Recommencez sur l'autre.",
+        "en": "Model tab, “Hole”. Click a wing, “All” in “Extents”, 8 as the diameter, then OK. Do it again on the other one."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.hole"
+        },
+        {
+          "point": [
+            0,
+            -25,
+            6
+          ]
+        },
+        {
+          "cliquer": "dialog:Extents"
+        },
+        {
+          "cliquer": "dialog:Extents:All"
+        },
+        {
+          "cliquer": "dialog:Diameter"
+        },
+        {
+          "taper": "8"
+        },
+        {
+          "cliquer": "dialog:ok"
+        },
+        {
+          "cliquer": "toolbar:solid.hole"
+        },
+        {
+          "point": [
+            0,
+            -6,
+            25
+          ]
+        },
+        {
+          "cliquer": "dialog:Extents"
+        },
+        {
+          "cliquer": "dialog:Extents:All"
+        },
+        {
+          "cliquer": "dialog:Diameter"
+        },
+        {
+          "taper": "8"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.hole",
+          "params": {
+            "position": [
+              0,
+              -25,
+              6
+            ],
+            "diameter": "8 mm",
+            "through_all": true
+          }
+        },
+        {
+          "command": "solid.hole",
+          "params": {
+            "position": [
+              0,
+              -6,
+              25
+            ],
+            "diameter": "8 mm",
+            "through_all": true
+          }
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Renforcer le coin",
+        "en": "Strengthen the corner"
+      },
+      "texte": {
+        "fr": "Un congé de 8 mm dans l'angle intérieur ajoute de la matière là où l'équerre casserait.",
+        "en": "An 8 mm fillet in the inner corner adds material right where the bracket would break."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Congé ». Cliquez sur l'arête du creux, tapez 8 dans « Rayon », puis « Terminé ».",
+        "en": "Model tab, “Fillet”. Click the edge in the corner, type 8 in “Radius”, then OK."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.fillet"
+        },
+        {
+          "point": [
+            0,
+            -6,
+            6
+          ]
+        },
+        {
+          "cliquer": "dialog:Radius"
+        },
+        {
+          "taper": "8"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.fillet",
+          "params": {
+            "edges": [
+              [
+                0,
+                -6,
+                6
+              ]
+            ],
+            "radius": "8 mm"
+          }
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites une équerre en L : deux ailes de 60 mm, épaisses de 5 mm, sur une largeur de 30 mm. Percez un trou de 6 mm dans chaque aile, puis arrondissez le creux du coin à 6 mm.",
+      "en": "Make an L-shaped bracket: two 60 mm wings, 5 mm thick, 30 mm wide. Drill a 6 mm hole in each wing, then round the inner corner to 6 mm."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          60,
+          60,
+          30
+        ]
+      },
+      {
+        "type": "trous",
+        "nombre": 2,
+        "diametre": 6,
+        "traversant": true,
+        "centre": false
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 17199.03
+      }
+    ],
+    "reussi": {
+      "fr": "Bravo ! Vous savez maintenant dessiner une pièce utile du début à la fin.",
+      "en": "Well done! You can now design a useful part from start to finish."
+    }
+  }
+}

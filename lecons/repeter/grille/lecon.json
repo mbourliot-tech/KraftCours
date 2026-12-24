@@ -1,0 +1,237 @@
+{
+  "format": 1,
+  "id": "grille",
+  "ordre": 70,
+  "solidcraft": "0.71.0",
+  "titre": {
+    "fr": "La grille de trous",
+    "en": "The grid of holes"
+  },
+  "resume": {
+    "fr": "Percer un trou, et laisser SolidCraft faire les onze autres.",
+    "en": "Drill one hole, and let SolidCraft make the other eleven."
+  },
+  "etapes": [
+    {
+      "titre": {
+        "fr": "Percer le premier trou",
+        "en": "Drill the first hole"
+      },
+      "texte": {
+        "fr": "Une plaque de 90 × 60 mm, épaisse de 6 mm, avec un seul trou de 6 mm près d'un coin.",
+        "en": "A plate of 90 × 60 mm, 6 mm thick, with a single 6 mm hole near a corner."
+      },
+      "ou": {
+        "fr": "L'appli refait ces étapes sans s'arrêter : vous les connaissez.",
+        "en": "The app goes through these steps without stopping: you know them already."
+      },
+      "commandes": [
+        {
+          "command": "sketch.create",
+          "params": {
+            "plane": "XY"
+          }
+        },
+        {
+          "command": "sketch.rectangle.center",
+          "params": {
+            "center": [
+              0,
+              0
+            ],
+            "corner": [
+              45,
+              30
+            ]
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l1"
+            ],
+            "value": "90 mm"
+          }
+        },
+        {
+          "command": "sketch.dimension",
+          "params": {
+            "entities": [
+              "l4"
+            ],
+            "value": "60 mm"
+          }
+        },
+        {
+          "command": "sketch.finish",
+          "params": {}
+        },
+        {
+          "command": "solid.extrude",
+          "params": {
+            "sketch": "Sketch1",
+            "distance": "6 mm"
+          }
+        },
+        {
+          "command": "solid.hole",
+          "params": {
+            "position": [
+              -30,
+              -20,
+              6
+            ],
+            "diameter": "6 mm",
+            "through_all": true
+          }
+        },
+        {
+          "command": "view.home",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "titre": {
+        "fr": "Répéter le trou",
+        "en": "Repeat the hole"
+      },
+      "texte": {
+        "fr": "La répétition rectangulaire copie le trou dans deux directions : 4 dans la longueur, 3 dans la largeur, tous les 20 mm. Si vous changez le premier trou, tous les autres suivent.",
+        "en": "The rectangular pattern copies the hole in two directions: 4 along the length, 3 across the width, every 20 mm. If you change the first hole, all the others follow."
+      },
+      "ou": {
+        "fr": "Onglet Modèle, « Répétition ». Type d'objet « Fonctions », cliquez sur le perçage dans l'historique. Choisissez une arête pour chaque direction, puis la quantité et le pas.",
+        "en": "Model tab, “Pattern”. Object type “Features”, click the hole in the timeline. Pick an edge for each direction, then the quantity and the spacing."
+      },
+      "gestes": [
+        {
+          "cliquer": "toolbar:solid.pattern.rectangular"
+        },
+        {
+          "cliquer": "dialog:Object Type"
+        },
+        {
+          "cliquer": "dialog:Object Type:Features"
+        },
+        {
+          "cliquer": "timeline:Hole1"
+        },
+        {
+          "cliquer": "dialog:Direction"
+        },
+        {
+          "point": [
+            0,
+            -30,
+            6
+          ]
+        },
+        {
+          "cliquer": "dialog:Quantity"
+        },
+        {
+          "taper": "4"
+        },
+        {
+          "cliquer": "dialog:ui.pattern_pitch"
+        },
+        {
+          "taper": "20"
+        },
+        {
+          "cliquer": "dialog:Direction 2"
+        },
+        {
+          "point": [
+            45,
+            0,
+            6
+          ]
+        },
+        {
+          "cliquer": "dialog:Quantity 2"
+        },
+        {
+          "taper": "3"
+        },
+        {
+          "cliquer": "dialog:ui.pattern_pitch_2"
+        },
+        {
+          "taper": "20"
+        },
+        {
+          "cliquer": "dialog:ok"
+        }
+      ],
+      "commandes": [
+        {
+          "command": "solid.pattern.rectangular",
+          "params": {
+            "features": [
+              "Hole1"
+            ],
+            "dir1": [
+              1,
+              0,
+              0
+            ],
+            "count1": 4,
+            "spacing1": "20 mm",
+            "dir2": [
+              0,
+              1,
+              0
+            ],
+            "count2": 3,
+            "spacing2": "20 mm"
+          }
+        }
+      ]
+    }
+  ],
+  "exercice": {
+    "enonce": {
+      "fr": "Faites une plaque de 100 × 60 mm, épaisse de 5 mm. Percez un trou traversant de 5 mm près d'un coin, puis répétez-le : 5 trous dans la longueur tous les 20 mm, et 2 dans la largeur à 40 mm.",
+      "en": "Make a plate of 100 × 60 mm, 5 mm thick. Drill a 5 mm through hole near a corner, then repeat it: 5 holes along the length every 20 mm, and 2 across the width, 40 mm apart."
+    },
+    "controles": [
+      {
+        "type": "corps",
+        "nombre": 1
+      },
+      {
+        "type": "dimensions",
+        "valeurs": [
+          100,
+          60,
+          5
+        ]
+      },
+      {
+        "type": "trous",
+        "nombre": 10,
+        "diametre": 5,
+        "traversant": true,
+        "centre": false
+      },
+      {
+        "type": "ecart-des-trous",
+        "valeur": 89.44
+      },
+      {
+        "type": "esquisses-contraintes"
+      },
+      {
+        "type": "volume",
+        "valeur": 29018.25
+      }
+    ],
+    "reussi": {
+      "fr": "Tout est juste. Dix trous, mais un seul à modifier.",
+      "en": "Everything is right. Ten holes, but only one to edit."
+    }
+  }
+}

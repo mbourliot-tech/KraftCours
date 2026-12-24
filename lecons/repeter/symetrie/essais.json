@@ -1,0 +1,413 @@
+[
+ {
+  "nom": "juste",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      60,
+      25
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "120 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "50 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "10 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": {
+      "face": [
+       54,
+       22.5,
+       10
+      ]
+     },
+     "project_edges": false
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      -40,
+      0
+     ],
+     "diameter": 16
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "16 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1.center",
+      "origin"
+     ],
+     "value": "40 mm"
+    }
+   },
+   {
+    "command": "sketch.constraint.horizontal",
+    "params": {
+     "points": [
+      "c1.center",
+      "origin"
+     ]
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch2",
+     "distance": "15 mm",
+     "operation": "join"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      -40,
+      0,
+      25
+     ],
+     "diameter": "6 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.mirror",
+    "params": {
+     "features": [
+      "Extrude2",
+      "Hole1"
+     ],
+     "plane": "YZ"
+    }
+   }
+  ],
+  "fautes": []
+ },
+ {
+  "nom": "un-seul-plot",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      60,
+      25
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "120 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "50 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "10 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": {
+      "face": [
+       54,
+       22.5,
+       10
+      ]
+     },
+     "project_edges": false
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      -40,
+      0
+     ],
+     "diameter": 16
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "16 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1.center",
+      "origin"
+     ],
+     "value": "40 mm"
+    }
+   },
+   {
+    "command": "sketch.constraint.horizontal",
+    "params": {
+     "points": [
+      "c1.center",
+      "origin"
+     ]
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch2",
+     "distance": "15 mm",
+     "operation": "join"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      -40,
+      0,
+      25
+     ],
+     "diameter": "6 mm",
+     "through_all": true
+    }
+   }
+  ],
+  "fautes": [
+   "nombre-de-trous"
+  ]
+ },
+ {
+  "nom": "plots-trop-pres",
+  "commandes": [
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": "XY"
+    }
+   },
+   {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      60,
+      25
+     ]
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l1"
+     ],
+     "value": "120 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "l4"
+     ],
+     "value": "50 mm"
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch1",
+     "distance": "10 mm"
+    }
+   },
+   {
+    "command": "sketch.create",
+    "params": {
+     "plane": {
+      "face": [
+       54,
+       22.5,
+       10
+      ]
+     },
+     "project_edges": false
+    }
+   },
+   {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      -30,
+      0
+     ],
+     "diameter": 16
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1"
+     ],
+     "value": "16 mm"
+    }
+   },
+   {
+    "command": "sketch.dimension",
+    "params": {
+     "entities": [
+      "c1.center",
+      "origin"
+     ],
+     "value": "30 mm"
+    }
+   },
+   {
+    "command": "sketch.constraint.horizontal",
+    "params": {
+     "points": [
+      "c1.center",
+      "origin"
+     ]
+    }
+   },
+   {
+    "command": "sketch.finish",
+    "params": {}
+   },
+   {
+    "command": "solid.extrude",
+    "params": {
+     "sketch": "Sketch2",
+     "distance": "15 mm",
+     "operation": "join"
+    }
+   },
+   {
+    "command": "solid.hole",
+    "params": {
+     "position": [
+      -30,
+      0,
+      25
+     ],
+     "diameter": "6 mm",
+     "through_all": true
+    }
+   },
+   {
+    "command": "solid.mirror",
+    "params": {
+     "features": [
+      "Extrude2",
+      "Hole1"
+     ],
+     "plane": "YZ"
+    }
+   }
+  ],
+  "fautes": [
+   "ecart-des-trous"
+  ]
+ }
+]
