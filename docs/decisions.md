@@ -38,6 +38,7 @@ Pourquoi KraftCours est fait ainsi, et les pièges de SolidCraft déjà rencontr
 - **Petits écrans** : une fenêtre d'outil trop longue ne publie que ses champs visibles ; le pointeur la fait défiler. La bulle d'aide de
   SolidCraft prend les clics et ouvre « Messages » : elle est fermée si elle couvre la cible. L'appli réduit sa hauteur pour laisser voir la
   barre d'outils.
+- **Anneau** : les positions données par SolidCraft ne comptent pas son échelle d'interface (`ui_scale`) ; l'appli la lit et l'applique.
 - **Installateur** : dans `app`, `cargo tauri build` avec `RUSTFLAGS=--remap-path-prefix=C:\Users\<nom>=~`, sinon le chemin du
   dossier personnel reste écrit dans l'exécutable publié. Français et anglais, sans droits d'administrateur, pas signé.
 - **Icône** : l'image entière à partir de 64 pixels ; en dessous, un gros plan du cube et du livre, sinon les cotes brouillent tout.

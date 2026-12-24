@@ -253,7 +253,9 @@ fn montrer(app: &AppHandle, canal: &mut Canal, etape: &Etape, nom: &str, point: 
     anneau::devant(nom);
     let mut manque = None;
     if !etape.gestes.is_empty() {
-        let anneau = |p| anneau::montrer(app, nom, p);
+        // Les positions données par SolidCraft ne comptent pas son réglage d'échelle d'interface.
+        let zoom = canal.requete("ui.prefs", json!({})).ok().and_then(|r| r["ui_scale"].as_f64()).unwrap_or(1.0);
+        let anneau = |p: Option<[f64; 2]>| anneau::montrer(app, nom, p.map(|[x, y]| [x * zoom, y * zoom]));
         let mut main = Main { canal: &mut *canal, position: *pointeur, lenteur, anneau: &anneau };
         manque = main.jouer(&etape.gestes).err();
         if manque.is_some() {

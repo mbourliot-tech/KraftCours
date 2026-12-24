@@ -9,6 +9,8 @@ SolidCraft: an animated pointer shows each action, a voice explains it, then it 
 
 ![Demo: the pointer draws a stem glass, then a lesson is created](docs/images/demo.en.webp)
 
+**[Watch the full video, with sound](docs/videos/KraftCours-en.mp4)** (1 min 17)
+
 | The lessons | A lesson | What you make |
 |---|---|---|
 | ![List of lessons](docs/images/lecons.png) | ![Introduction of a lesson](docs/images/lecon.png) | ![A stem glass modelled in SolidCraft](docs/images/verre.png) |

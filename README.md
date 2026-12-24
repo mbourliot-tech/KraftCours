@@ -9,6 +9,8 @@ qui se place à côté de SolidCraft : un pointeur animé montre chaque geste, u
 
 ![Démonstration : le pointeur dessine un verre à pied, puis on crée une leçon](docs/images/demo.webp)
 
+**[Voir la vidéo complète, avec le son](docs/videos/KraftCours-fr.mp4)** (1 min 15)
+
 | La liste des leçons | Une leçon | Ce qu'on y fabrique |
 |---|---|---|
 | ![Liste des leçons](docs/images/lecons.png) | ![Présentation d'une leçon](docs/images/lecon.png) | ![Un verre à pied modélisé dans SolidCraft](docs/images/verre.png) |
