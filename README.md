@@ -7,6 +7,8 @@ qui se place à côté de SolidCraft : un pointeur animé montre chaque geste, u
 
 **Et vous pouvez créer vos propres leçons, sans programmer**, puis les partager avec tout le monde.
 
+![Démonstration : le pointeur dessine un verre à pied, puis on crée une leçon](docs/images/demo.webp)
+
 | La liste des leçons | Une leçon | Ce qu'on y fabrique |
 |---|---|---|
 | ![Liste des leçons](docs/images/lecons.png) | ![Présentation d'une leçon](docs/images/lecon.png) | ![Un verre à pied modélisé dans SolidCraft](docs/images/verre.png) |

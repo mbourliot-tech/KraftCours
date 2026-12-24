@@ -7,6 +7,8 @@ SolidCraft: an animated pointer shows each action, a voice explains it, then it 
 
 **And you can create your own lessons, without programming**, then share them with everyone.
 
+![Demo: the pointer draws a stem glass, then a lesson is created](docs/images/demo.en.webp)
+
 | The lessons | A lesson | What you make |
 |---|---|---|
 | ![List of lessons](docs/images/lecons.png) | ![Introduction of a lesson](docs/images/lecon.png) | ![A stem glass modelled in SolidCraft](docs/images/verre.png) |
